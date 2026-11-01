@@ -65,13 +65,11 @@ Six separate folders are archived in this repository: __diffusion__ contains the
 If you found this library useful, we appreciate your support if you consider citing the following paper:
 
 ```bibtex
-@misc{xie2026physicsguideddiffusionmodelsinverse,
-      title={Physics-guided diffusion models for inverse design of disordered metamaterials}, 
-      author={Ziyuan Xie and Weipeng Xu and Dazhi Zhao and Wenchang Zhang and Daoyang Dong and Bingbing Xu and Ning Liu and Sheng Mao and Tianju Xue},
-      year={2026},
-      eprint={2603.16209},
-      archivePrefix={arXiv},
-      primaryClass={cs.CE},
-      url={https://arxiv.org/abs/2603.16209}, 
+@article{xie2026physics,
+  title={Physics-guided diffusion models for inverse design of disordered metamaterials},
+  author={Xie, Ziyuan and Xu, Weipeng and Zhao, Dazhi and Zhang, Wenchang and Dong, Daoyang and Xu, Bingbing and Liu, Ning and Mao, Sheng and Xue, Tianju},
+  journal={npj Computational Materials},
+  year={2026},
+  publisher={Nature Publishing Group UK, London}
 }
 ```
